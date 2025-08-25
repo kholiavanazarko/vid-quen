@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>ЧудоМаг — незвичайний магазин</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛒 ЧудоМаг</h1>
+            <p>Найсмішніші товари за найсмішнішими цінами!</p>
+        </header>
+
+        <main>
+            <section class="products">
+                <h2>Наші товари</h2>
+                <div class="product">
+                    <h3>Кефір</h3>
+                    <p class="price sale">49 грн <span>(знижка!)</span></p>
+                    <button class="buy-btn" data-name="Кефір" data-price="49">Замовити</button>
+                </div>
+
+                <div class="product">
+                    <h3>Лабубу</h3>
+                    <p class="price">799 грн</p>
+                    <button class="buy-btn" data-name="Лабубу" data-price="799">Замовити</button>
+                </div>
+
+                <div class="product">
+                    <h3>Палка з какашкою</h3>
+                    <p class="price">3.14 грн</p>
+                    <button class="buy-btn" data-name="Палка з какашкою" data-price="3.14">Замовити</button>
+                </div>
+
+                <div class="product sold-out">
+                    <h3>Зволожувач повітря</h3>
+                    <p class="price">1699 грн <span>(розпродано)</span></p>
+                    <button class="buy-btn" disabled>Немає в наявності</button>
+                </div>
+            </section>
+
+            <section class="order-form" id="orderForm" style="display: none;">
+                <h2>Оформлення замовлення</h2>
+                <form id="checkoutForm">
+                    <input type="hidden" id="productInfo" name="product" />
+
+                    <label>Товар: <span id="productName"></span></label><br>
+
+                    <label for="fullName">ПІБ:</label>
+                    <input type="text" id="fullName" name="fullName" required /><br>
+
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" required /><br>
+
+                    <label for="npOffice">Відділення Нової Пошти:</label>
+                    <input type="text" id="npOffice" name="npOffice" placeholder="Наприклад: Київ, відділення №5" required /><br>
+
+                    <button type="submit">Підтвердити замовлення</button>
+                    <button type="button" id="cancelBtn">Скасувати</button>
+                </form>
+            </section>
+
+            <div id="successMessage" style="display: none; color: green; font-weight: bold;">
+                🎉 Дякуємо за замовлення! Ми зв'яжемося з вами найближчим часом.
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 ЧудоМаг — все найсмішніше тільки у нас!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
